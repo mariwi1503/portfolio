@@ -56,6 +56,24 @@ export const demoApps: DemoApp[] = [
     linkType: "demo",
   },
   {
+    id: "pos",
+    title: "POS Kedai Berkah",
+    platform: "Web",
+    category: { en: "Business", id: "Bisnis" },
+    description: {
+      en: "A simple Point of Sale (POS) application that helps cashiers and business owners easily track transactions.",
+      id: "Aplikasi POS / Kasir sederhana yang bisa memudahkan kasir dan juga pemilik bisnis dalam melacak transaksi",
+    },
+    features: {
+      en: ['Dashboard', 'Transaction', 'Chasier'],
+      id: ["Dashboard", 'Transaksi', 'Kasir',],
+    },
+    theme: "lilac",
+    screenshot: '/prototype/pos.png',
+    url: 'https://pos-lombok.vercel.app/',
+    linkType: "demo",
+  },
+  {
     id: "faiz",
     title: "Mini Market Faiz",
     platform: "Web",
